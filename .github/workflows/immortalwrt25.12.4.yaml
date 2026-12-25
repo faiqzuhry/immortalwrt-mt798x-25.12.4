@@ -16,9 +16,9 @@ permissions:
   contents: write
 
 env:
-  SOURCE_REPO: https://github.com/tfnhui/immortalwrt-mt798x-25.12
-  SOURCE_COMMIT: 5682ac8787f65e56a2d6555440a687535f59531b
-  SOURCE_EXPECTED_SYNC: ae65e1de69971b5a2e3cf7e39390ee93f274d488
+  SOURCE_REPO: https://github.com/faiqzuhry/immortalwrt-mt798x-25.12.4
+  SOURCE_COMMIT: 14c2317fe626b3260df59415ad7facf7221e1680
+  SOURCE_EXPECTED_SYNC: 5682ac8787f65e56a2d6555440a687535f59531b
   CONFIG_FILE: rax3000m/immortalwrt-chasey/rax3000m-imoutowrt.config
 
   MODEM_REPO: https://github.com/fildunsky/luci-app-5gmodem.git
